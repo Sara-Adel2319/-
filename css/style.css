@@ -1,0 +1,358 @@
+*, *::after, *::before{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    direction: rtl;
+    background-color: #fbf9fa;
+}
+
+.container{
+    width: 90%;
+    margin: auto;
+    border: 0.88px solid #f6f3f4;
+    padding: 16px;
+    border-radius: 16px;
+    box-shadow: 0 1px 3px 0 #0000001a;
+}
+
+ul{
+    list-style: none;
+}
+
+span, a{
+    display: inline-block;
+}
+
+a{
+    text-decoration: none;
+    color: #000;
+}
+
+button{
+    cursor: pointer;
+}
+
+img{
+    width: 100%;
+    display: block;
+}
+
+/* ====================================== */
+
+.sidebar{
+    display: none;
+}
+
+.main { 
+    background-color: #FEFEFF; 
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+    gap: 0px 0px;
+    grid-auto-flow: row;
+    grid-template-areas:
+    "header header header header header"
+    "sec2-1 sec2-1 sec2-1 sec2-1 sec2-1"
+    "sec2-2 sec2-2 sec2-2 sec2-2 sec2-2"
+    "sec2-3 sec2-3 sec2-3 sec2-3 sec2-3"
+    "sec3 sec3 sec3 sec3 sec3"
+    "table table table table table"
+    "sec4 sec4 sec4 sec4 sec4"
+    "budget budget budget budget budget"
+    "sec5 sec5 sec5 sec5 sec5"
+    "sec6 sec6 sec6 sec6 sec6"
+    "payment payment payment payment payment";
+    
+}
+
+.header { 
+    grid-area: header;
+}
+
+.header .container{
+    border: 0.88px solid #f6f3f4;
+    margin-top: 16px;
+    padding: 16px;
+    border-radius: 16px;
+    box-shadow: 0 1px 3px 0 #0000001a;
+}
+
+.logo{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.logo .logo-icon{
+    background-color: #3D3DE2;
+    color: #fff;
+    padding: 12px 14px;
+    border-radius: 15px;
+}
+
+.logo .title h1{
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.logo .title p{
+    font-size: 12px;
+    font-weight: 600;
+    color: #4a5565;
+}
+
+.header .actions{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header .actions .quick-actions{
+    display: flex;
+    gap: 5px;
+}
+
+.header .actions .quick-actions .icon{
+    font-size: 16px;
+    color: #364153;
+    border: 0.8px solid #ebe6e7;
+    border-radius: 12px;
+    padding: 4px 6px;
+}
+
+.header .actions .quick-actions .icon:hover{
+    background-color: #F3F4F6;
+}
+
+.header .user-profile .userCap{
+    display: none;
+}
+
+.header .user-profile{
+    border-radius: 12px;
+    width: 60px;
+    height: 50px;
+    border: 0.8px solid #ebe6e7;
+    padding: 8px 12px;
+    background-color: #fff;
+    box-shadow: 0 1px 3px #0000001a;
+    transition: all 0.25s;
+}
+
+.header .user-profile:hover{
+    box-shadow: 0 2px 4px #0000001a;
+    scale: 1.01;
+}
+
+.header .user-profile .userimg{
+    width: 32px;
+    height: 32px;
+}
+
+.header .user-profile .userimg img{
+    border-radius: 12px;
+    border: 0.8px solid #f6f3f4;
+}
+
+.header .status{
+    display: none;
+}
+
+.header .statusFull{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+    width: 100%;
+    background-color: #F0FDF4;
+    margin-top: 16px;
+    padding: 6px 12px;
+    border: 0.8px solid #dcfce7;
+    border-radius: 12px;
+}
+
+.header .statusFull span{
+    color: #008236;
+}
+
+.header .statusFull .status-icon{
+    font-size: 10px;
+    color: #00c951;
+}
+
+.sec2-1 { 
+    grid-area: sec2-1;
+    margin-top: 16px;
+}
+
+.sec2-1 .container{
+    padding: 32px;
+}
+
+span{
+    font-size: 14px;
+    font-weight: 600;
+    color: #6a7282;
+    margin-bottom: 8px;
+}
+
+h3{
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.green{
+    color: #00a63e;
+    font-size: 14px;
+    font-weight: 600;
+    margin-top: 8px;
+}
+
+.red{
+    color: #e7000b;
+    font-size: 14px;
+    font-weight: 600;
+    margin-top: 8px;
+}
+
+.sec2-2 { 
+    grid-area: sec2-2; 
+    margin-top: 16px;
+}
+
+.sec2-2 .container{
+    padding: 32px;
+}
+
+.sec2-3 { 
+    grid-area: sec2-3; 
+    margin-top: 16px;
+}
+
+.sec2-3 .container{
+    padding: 32px;
+}
+
+.sec3 { 
+    grid-area: sec3; 
+}
+
+.table { 
+    grid-area: table; 
+}
+
+.sec4 { 
+    grid-area: sec4; 
+}
+
+.payment { 
+    grid-area: payment; 
+}
+
+.sec5 { 
+    grid-area: sec5; 
+}
+
+.sec6 { 
+    grid-area: sec6; 
+}
+
+.budget { 
+    grid-area: budget; 
+}
+
+
+
+/* ====================================== */
+
+
+
+
+
+@media screen and (min-width: 640px) {
+    
+}
+
+@media screen and (min-width: 768px) {
+    .body {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+    gap: 0px 0px;
+    grid-auto-flow: row;
+    grid-template-areas:
+    "main main main main main main sidebar"
+    "main main main main main main sidebar"
+    "main main main main main main sidebar"
+    "main main main main main main sidebar"
+    "main main main main main main sidebar"
+    "main main main main main main sidebar"
+    "main main main main main main sidebar"
+    "main main main main main main sidebar"
+    "main main main main main main sidebar";
+        }
+
+    
+    .main {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+    gap: 0px 0px;
+    grid-auto-flow: row;
+    grid-template-areas:
+    "header header header header header header"
+    "sec2-1 sec2-1 sec2-2 sec2-2 sec2-3 sec2-3"
+    "sec5 sec5 sec5 sec3 sec3 sec3"
+    "table table table table table table"
+    "table table table table table table"
+    "sec6 sec6 sec6 sec4 sec4 sec4"
+    "sec6 sec6 sec6 sec4 sec4 sec4"
+    "payment payment payment budget budget budget"
+    "payment payment payment budget budget budget";
+    }
+}
+
+@media screen and (min-width: 1024px) {
+    
+
+}
+
+@media screen and (min-width: 1280px) {
+    .body {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+    gap: 0px 0px;
+    grid-auto-flow: row;
+    grid-template-areas:
+    "main main main main main main main main main sidebar sidebar sidebar"
+    "main main main main main main main main main sidebar sidebar sidebar"
+    "main main main main main main main main main sidebar sidebar sidebar"
+    "main main main main main main main main main sidebar sidebar sidebar"
+    "main main main main main main main main main sidebar sidebar sidebar"
+    "main main main main main main main main main sidebar sidebar sidebar"
+    "main main main main main main main main main sidebar sidebar sidebar"
+    "main main main main main main main main main sidebar sidebar sidebar";
+    }
+
+    .main {  display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+    gap: 0px 0px;
+    grid-auto-flow: row;
+    grid-template-areas:
+    "header header header header header header header header header"
+    "sec2-1 sec2-1 sec2-1 sec2-2 sec2-2 sec2-2 sec2-3 sec2-3 sec2-3"
+    "table table table table table table sec3 sec3 sec3"
+    "table table table table table table sec4 sec4 sec4"
+    "payment payment payment sec5 sec5 sec5 budget budget budget"
+    "payment payment payment sec5 sec5 sec5 budget budget budget"
+    "payment payment payment sec6 sec6 sec6 budget budget budget"
+    "payment payment payment sec6 sec6 sec6 budget budget budget";
+}
+}
